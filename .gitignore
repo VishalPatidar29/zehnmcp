@@ -1,0 +1,50 @@
+# ── Dependencies ──────────────────────────────────────────────────────────────
+vendor/
+node_modules/
+
+# ── Build output ──────────────────────────────────────────────────────────────
+dist/
+build/
+*.min.js
+*.min.css
+
+# ── Environment & secrets ─────────────────────────────────────────────────────
+.env
+.env.*
+*.local
+
+# ── MCP configuration (may contain auth tokens) ───────────────────────────────
+.mcp.json
+
+# ── IDE & editor ──────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+*.code-workspace
+
+# ── OS junk ───────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── WordPress ─────────────────────────────────────────────────────────────────
+wp-config.php
+
+# ── Composer ──────────────────────────────────────────────────────────────────
+composer.lock
+
+# ── NPM / Yarn ────────────────────────────────────────────────────────────────
+package-lock.json
+yarn.lock
+
+# ── PHP ───────────────────────────────────────────────────────────────────────
+*.log
+
+# ── Test & coverage output ────────────────────────────────────────────────────
+.phpunit.result.cache
+coverage/
+tests/coverage/
+
+# ── Claude Code session data ──────────────────────────────────────────────────
+.claude/
